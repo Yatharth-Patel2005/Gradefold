@@ -22,4 +22,4 @@ With the Python dependencies installed, run `python scripts/train_cohort.py` to 
 
 Data adapted from N. Yilmaz and B. Şekeroğlu (2019), [Higher Education Students Performance Evaluation](https://doi.org/10.24432/C51G82), UCI Machine Learning Repository, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-A fresh visit or reload opens with an original Gradefold quote. Enter dashboard or Escape dismisses it early. Internal navigation and direct section links skip the opening. The semester dashboard lets you save a baseline and compare subsequent forecasts in percentage points for the current page session.
+The semester dashboard lets you save a baseline and compare subsequent forecasts in percentage points for the current page session.

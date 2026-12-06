@@ -703,39 +703,6 @@ dialog::backdrop {
 }
 .grade-counts small { color: var(--muted); }
 
-.quote-opening {
-  position: fixed;
-  inset: 0;
-  width: 100%;
-  max-width: none;
-  height: 100%;
-  max-height: none;
-  margin: 0;
-  border: 0;
-  border-radius: 0;
-  padding: 24px;
-  color: #f6f8eb;
-  background-color: #193738;
-  background-image: radial-gradient(ellipse at 85% 8%, #54734d88, transparent 55%),
-    linear-gradient(#b0c9a70c 1px, transparent 1px), linear-gradient(90deg,#b0c9a70c 1px, transparent 1px);
-  background-size: auto, 32px 32px, 32px 32px;
-  transition: opacity .5s ease;
-}
-.quote-opening[open] { display: grid; place-items: center; }
-.quote-opening::backdrop { background: transparent; }
-.quote-opening.leaving { opacity: 0; }
-.quote-content { text-align: center; max-width: 58rem; }
-.quote-brand { display: inline-flex; align-items: center; gap: 8px; font-weight: 700; }
-.quote-brand img { width: 38px; }
-.quote-content blockquote {
-  margin: 28px auto 34px;
-  max-width: 23ch;
-  font: italic clamp(2.3rem,6vw,5rem)/1.08 Georgia,serif;
-  letter-spacing: -.04em;
-  color: #e3f2b1;
-}
-.quote-content button { color: inherit; border: 1px solid #aac2a6; background: transparent; border-radius: 24px; padding: 9px 18px; }
 .comparison { background: white; border: 1px solid var(--line); border-radius: 12px; padding: 18px 22px; margin-top: 14px; }
 .comparison h2 { font-size: 1.5rem; }
 .comparison p { line-height: 1.5; margin: 8px 0 12px; }
-@media(prefers-reduced-motion:reduce){ .quote-opening { transition: none; } }
