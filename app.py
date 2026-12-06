@@ -37,8 +37,8 @@ def predict_student(
     return round(percentage, 1), outcome
 
 
-with gr.Blocks(title="ScoreSync") as demo:
-    gr.Markdown("# ScoreSync — Student Performance Prediction")
+with gr.Blocks(title="Gradefold") as demo:
+    gr.Markdown("# Gradefold — Semester Forecast")
     gr.Markdown(
         "Enter a student's academic details to estimate their "
         "final percentage and predicted outcome."

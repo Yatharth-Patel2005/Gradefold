@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#172f32">
+<meta name="description" content="Explore your GTU semester forecast with Gradefold. Adjust marks, attendance and study habits to see a model-based estimate.">
+<title>Gradefold · Semester forecast</title>
+<link rel="icon" href="./icon.svg" type="image/svg+xml"><link rel="stylesheet" href="./style.css"><script type="module" src="./app.mjs"></script>
+</head>
+<body>
+<header><div class="top wrap"><a href="./" class="brand" aria-label="Gradefold home"><span class="mark" aria-hidden="true"></span>Gradefold</a><nav aria-label="Main navigation"><a href="#workspace">Forecast</a><button type="button" id="notes-top">Model notes</button></nav></div></header>
+<main class="wrap">
+<section class="hero" aria-labelledby="page-title">
+<div class="hero-text"><p class="eyebrow"><span></span>GTU ENGINEERING</p>
+<h1 id="page-title">Semester <i>forecast.</i></h1>
+<p>Explore how your marks and study habits shape your predicted result.</p></div>
+<div class="blueprint" aria-hidden="true"><div class="fold"><b></b><b></b><b></b><b></b><b></b><b></b></div></div>
+</section>
+<div class="workspace" id="workspace">
+<section class="sheet"><div class="section-title"><div><p class="kicker">SCENARIO BUILDER</p><h2>Your inputs</h2></div><button class="reset" id="reset"><span aria-hidden="true">↺</span> Reset</button></div>
+<div class="tabs" role="tablist" aria-label="Input categories"><button role="tab" id="tab-marks" aria-controls="fields" aria-selected="true" data-panel="marks">Academics</button><button role="tab" id="tab-habits" aria-controls="fields" aria-selected="false" tabindex="-1" data-panel="habits">Study habits</button><button role="tab" id="tab-profile" aria-controls="fields" aria-selected="false" tabindex="-1" data-panel="profile">Profile</button></div>
+<div id="fields" role="tabpanel" aria-labelledby="tab-marks" tabindex="0"></div>
+</section>
+<aside aria-label="Prediction"><div class="result"><div class="result-inner"><p class="kicker">LIVE FORECAST</p><h2>Predicted result</h2><div class="big"><output id="percent">—</output><span>%</span></div><p class="result-label">Estimated final percentage</p><div class="scale" aria-hidden="true"><div id="fill"></div></div><div class="scale-ends" aria-hidden="true"><span>0%</span><span>100%</span></div></div>
+<div class="outcome"><span>Predicted outcome</span><strong id="outcome">—</strong></div></div>
+<p class="disclosure">Based on synthetic student data. For exploration only. <button class="inline" id="notes-side">Model notes</button></p></aside>
+</div></main>
+<p class="sr" id="status" role="status" aria-live="polite"></p>
+<dialog aria-labelledby="dialog-title" id="notes"><div class="dialog-head"><p class="kicker">GRADEFOLD</p><button id="close" aria-label="Close model notes">✕</button></div><h2 id="dialog-title">Model notes</h2><p>The percentage comes from a linear regression model. A separate logistic regression model predicts “Pass” or “At Risk.” The two estimates can differ near a decision boundary.</p><p>Both models were trained on synthetic student records. Their outputs are demonstrations, not official GTU grades or validated assessments of individual students.</p><p>Calculations run in your browser. Reloading the page restores the example inputs.</p></dialog>
+<noscript>Enable JavaScript to calculate your forecast.</noscript>
+</body></html>
