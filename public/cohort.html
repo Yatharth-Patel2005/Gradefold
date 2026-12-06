@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#172f32">
+  <meta name="description" content="Explore recorded university course grades alongside a tested forecast from 145 student records.">
+  <title>University records · Gradefold</title>
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css"><script type="module" src="./cohort.mjs"></script>
+</head>
+<body>
+<header><div class="top wrap">
+  <a href="./" class="brand" aria-label="Gradefold home"><span class="mark" aria-hidden="true"></span>Gradefold</a>
+  <nav aria-label="Main navigation"><a href="#workspace">Forecast</a><a href="#evaluation">Model notes</a></nav>
+</div></header>
+<main class="wrap">
+  <section class="hero" aria-labelledby="title">
+    <div class="hero-text"><p class="eyebrow"><span></span>2019 UNIVERSITY COHORT</p>
+      <h1 id="title">Course <i>forecast.</i></h1>
+      <p>Explore final course grades from 145 engineering and education students.</p>
+    </div>
+    <div class="blueprint" aria-hidden="true"><div class="fold"><b></b><b></b><b></b><b></b><b></b><b></b></div></div>
+  </section>
+  <nav class="source-picker" aria-label="Forecast source"><a href="./">GTU demo</a><a href="./cohort.html" aria-current="page">University records</a></nav>
+  <div id="workspace" class="workspace">
+    <section class="sheet">
+      <p class="kicker">COURSE PROFILE</p><h2>Your inputs</h2>
+      <form id="course-fields"></form>
+    </section>
+    <aside><div class="result"><div class="result-inner">
+      <p class="kicker">COURSE ESTIMATE</p><h2>Final letter grade</h2>
+      <div class="big"><output aria-live="polite" id="course-grade">—</output></div>
+      <p class="result-label" id="grade-caption">On the study’s eight-grade scale</p>
+    </div></div><p id="error-summary" class="disclosure"></p></aside>
+  </div>
+  <section class="sheet cohort-details" aria-labelledby="observed">
+    <p class="kicker">RECORDED OUTCOMES</p><h2 id="observed">What students earned</h2>
+    <p id="group-summary"></p>
+    <div id="grade-counts" class="grade-counts"></div>
+  </section>
+  <section class="sheet cohort-details" id="evaluation">
+    <p class="kicker">MODEL NOTES</p><h2>How well does it work?</h2>
+    <p id="test-result"></p>
+    <p>The model uses previous GPA on a 4-point scale, weekly study time and attendance. Study habits were self-reported. Changing an input explores an association in this cohort. It does not establish that changing the habit causes a better grade.</p>
+    <p>The study measured individual course grades. GTU semester SPI and final percentage are outside this model’s scope.</p>
+    <p>Source: N. Yilmaz and B. Şekeroğlu (2019), <a href="https://doi.org/10.24432/C51G82">Higher Education Students Performance Evaluation</a>, UCI. Gradefold fitted a model and aggregated grade counts from the <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> dataset.</p>
+  </section>
+</main>
+<noscript>Enable JavaScript to explore the recorded grades and forecast.</noscript>
+</body>
+</html>

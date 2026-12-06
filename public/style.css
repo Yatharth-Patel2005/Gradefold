@@ -658,3 +658,47 @@ dialog::backdrop {
     scroll-behavior: auto;
   }
 }
+
+.source-picker {
+  display: inline-flex;
+  gap: 4px;
+  padding: 4px;
+  margin-bottom: 18px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: #edf1e8;
+}
+.source-picker a {
+  padding: 8px 14px;
+  border: 0;
+  border-radius: 6px;
+  font-weight: 550;
+}
+.source-picker a[aria-current="page"] {
+  background: var(--ink);
+  color: white;
+}
+.cohort-details {
+  margin: 0 0 22px;
+  padding-bottom: 25px;
+}
+.cohort-details p:not(.kicker) {
+  max-width: 75ch;
+  line-height: 1.6;
+}
+#workspace:has(#course-fields) {
+  margin-bottom: 24px;
+}
+.grade-counts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(85px,1fr));
+  gap: 12px;
+}
+.grade-counts div {
+  display: grid;
+  gap: 5px;
+  padding: 10px 12px;
+  background: #f3f6ee;
+  border-radius: 6px;
+}
+.grade-counts small { color: var(--muted); }
