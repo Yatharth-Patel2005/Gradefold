@@ -21,3 +21,5 @@ The university model uses 145 student records collected in 2019 across nine cour
 With the Python dependencies installed, run `python scripts/train_cohort.py` to fetch and verify the official archive and regenerate the browser model and aggregate counts. Use `--archive PATH` for a local copy of the same ZIP. Individual records are excluded from the deployed site.
 
 Data adapted from N. Yilmaz and B. Şekeroğlu (2019), [Higher Education Students Performance Evaluation](https://doi.org/10.24432/C51G82), UCI Machine Learning Repository, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+A fresh visit or reload opens with an original Gradefold quote. Enter dashboard or Escape dismisses it early. Internal navigation and direct section links skip the opening. The semester dashboard lets you save a baseline and compare subsequent forecasts in percentage points for the current page session.

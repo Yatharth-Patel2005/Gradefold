@@ -30,6 +30,13 @@ const status = document.querySelector('#status');
 let active = 'marks';
 let model;
 let announcement;
+let baseline = null;
+const baselineButton = document.querySelector('#baseline');
+baselineButton.addEventListener('click', () => {
+  baseline = Number(document.querySelector('#percent').value);
+  baselineButton.textContent = 'Replace baseline';
+  update();
+});
 
 function update() {
   if (!model) return;
@@ -40,6 +47,12 @@ function update() {
   const badge = document.querySelector('#outcome');
   badge.textContent = outcome;
   badge.classList.toggle('risk', outcome === 'At Risk');
+  baselineButton.disabled = false;
+  if (baseline !== null) {
+    const delta = Math.round((Number(formatted) - baseline) * 10) / 10;
+    const difference = delta === 0 ? 'No change' : Math.abs(delta).toFixed(1) + ' percentage points ' + (delta > 0 ? 'higher' : 'lower');
+    document.querySelector('#delta').textContent = difference + ' compared with your saved ' + baseline.toFixed(1) + '% forecast.';
+  }
   clearTimeout(announcement);
   announcement = setTimeout(() => { status.textContent = 'Forecast ' + formatted + ' percent. ' + outcome + '.'; }, 350);
 }
