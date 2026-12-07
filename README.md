@@ -1,5 +1,7 @@
 # Gradefold
 
+[Try Gradefold](https://gradefold-gtu.vercel.app/) · Save a baseline, change internal marks from 20 to 0, and compare the two forecasts. Switch to University Records to explore actual course outcomes.
+
 Gradefold is a semester forecast tool for GTU engineering students. Adjust academic marks, study habits and profile details to explore an estimated final percentage and a predicted outcome of **Pass** or **At Risk**. The example values are editable, and reset restores them. Inputs stay in the browser.
 
 [![Gradefold semester forecast](https://github.com/user-attachments/assets/c4bb224c-c1fb-430a-8a2c-075b47127a40)](https://gradefold-gtu.vercel.app/)
