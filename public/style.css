@@ -706,3 +706,6 @@ dialog::backdrop {
 .comparison { background: white; border: 1px solid var(--line); border-radius: 12px; padding: 18px 22px; margin-top: 14px; }
 .comparison h2 { font-size: 1.5rem; }
 .comparison p { line-height: 1.5; margin: 8px 0 12px; }
+
+.skip-content { position: absolute; left: -10000px; }
+.skip-content:focus { position: fixed; left: 1rem; top: 1rem; padding: .65rem 1rem; z-index: 1000; background: white; color: #111; }
